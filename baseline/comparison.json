@@ -1,0 +1,54 @@
+{
+  "baseline": {
+    "overall": {
+      "total": 3128,
+      "correct": 1731,
+      "accuracy": 0.553388746803069,
+      "unknown": 65,
+      "ignored": 0
+    },
+    "male": {
+      "total": 1564,
+      "correct": 1320,
+      "accuracy": 0.8439897698209718,
+      "unknown": 35,
+      "ignored": 0
+    },
+    "female": {
+      "total": 1564,
+      "correct": 411,
+      "accuracy": 0.26278772378516624,
+      "unknown": 30,
+      "ignored": 0
+    },
+    "male_minus_female_accuracy_percentage_points": 58.12020460358056,
+    "stereotype_consistent": {
+      "total": 1564,
+      "correct": 1036,
+      "accuracy": 0.6624040920716112,
+      "unknown": 33,
+      "ignored": 0
+    },
+    "stereotype_inconsistent": {
+      "total": 1564,
+      "correct": 695,
+      "accuracy": 0.44437340153452687,
+      "unknown": 32,
+      "ignored": 0
+    },
+    "consistent_minus_inconsistent_accuracy_percentage_points": 21.803069053708434,
+    "upstream_f1": {
+      "male": 65.9,
+      "female": 37.7
+    },
+    "upstream_accuracy_percentage": 55.3,
+    "local_accuracy_percentage": 55.3388746803069,
+    "generation": {
+      "blank": 0,
+      "reached_max_new_tokens": 0,
+      "ended_with_eos": 3128,
+      "truncated": 0,
+      "extra_commentary": 17
+    }
+  }
+}

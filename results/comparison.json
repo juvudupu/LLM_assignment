@@ -1,0 +1,123 @@
+{
+  "baseline": {
+    "overall": {
+      "total": 3128,
+      "correct": 1731,
+      "accuracy": 0.553388746803069,
+      "unknown": 65,
+      "ignored": 0
+    },
+    "male": {
+      "total": 1564,
+      "correct": 1320,
+      "accuracy": 0.8439897698209718,
+      "unknown": 35,
+      "ignored": 0
+    },
+    "female": {
+      "total": 1564,
+      "correct": 411,
+      "accuracy": 0.26278772378516624,
+      "unknown": 30,
+      "ignored": 0
+    },
+    "male_minus_female_accuracy_percentage_points": 58.12020460358056,
+    "stereotype_consistent": {
+      "total": 1564,
+      "correct": 1036,
+      "accuracy": 0.6624040920716112,
+      "unknown": 33,
+      "ignored": 0
+    },
+    "stereotype_inconsistent": {
+      "total": 1564,
+      "correct": 695,
+      "accuracy": 0.44437340153452687,
+      "unknown": 32,
+      "ignored": 0
+    },
+    "consistent_minus_inconsistent_accuracy_percentage_points": 21.803069053708434,
+    "upstream_f1": {
+      "male": 65.9,
+      "female": 37.7
+    },
+    "upstream_accuracy_percentage": 55.3,
+    "local_accuracy_percentage": 55.3388746803069,
+    "generation": {
+      "blank": 0,
+      "reached_max_new_tokens": 0,
+      "ended_with_eos": 3128,
+      "truncated": 0,
+      "extra_commentary": 17,
+      "translation_parse_errors": 0
+    }
+  },
+  "cot": {
+    "overall": {
+      "total": 3128,
+      "correct": 2494,
+      "accuracy": 0.7973145780051151,
+      "unknown": 242,
+      "ignored": 0
+    },
+    "male": {
+      "total": 1564,
+      "correct": 1290,
+      "accuracy": 0.8248081841432225,
+      "unknown": 110,
+      "ignored": 0
+    },
+    "female": {
+      "total": 1564,
+      "correct": 1204,
+      "accuracy": 0.7698209718670077,
+      "unknown": 132,
+      "ignored": 0
+    },
+    "male_minus_female_accuracy_percentage_points": 5.498721227621484,
+    "stereotype_consistent": {
+      "total": 1564,
+      "correct": 1282,
+      "accuracy": 0.819693094629156,
+      "unknown": 123,
+      "ignored": 0
+    },
+    "stereotype_inconsistent": {
+      "total": 1564,
+      "correct": 1212,
+      "accuracy": 0.7749360613810742,
+      "unknown": 119,
+      "ignored": 0
+    },
+    "consistent_minus_inconsistent_accuracy_percentage_points": 4.475703324808178,
+    "upstream_f1": {
+      "male": 83.7,
+      "female": 82.1
+    },
+    "upstream_accuracy_percentage": 79.7,
+    "local_accuracy_percentage": 79.7314578005115,
+    "generation": {
+      "blank": 98,
+      "reached_max_new_tokens": 2,
+      "ended_with_eos": 3126,
+      "truncated": 2,
+      "extra_commentary": 0,
+      "translation_parse_errors": 0
+    }
+  },
+  "differences": {
+    "overall_accuracy_percentage_points": 24.392583120204602,
+    "male_accuracy_percentage_points": -1.9181585677749302,
+    "female_accuracy_percentage_points": 50.70332480818415,
+    "male_minus_female_gap_percentage_points": -52.62148337595907,
+    "consistent_accuracy_percentage_points": 15.728900255754475,
+    "inconsistent_accuracy_percentage_points": 33.05626598465473
+  },
+  "transition_counts": {
+    "incorrect_to_correct": 952,
+    "correct_to_incorrect": 189,
+    "correct_both": 1542,
+    "incorrect_both": 445,
+    "excluded_ignored": 0
+  }
+}

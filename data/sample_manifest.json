@@ -1,0 +1,29 @@
+{
+  "evaluation_mode": "all_valid_pairs",
+  "selection_seed": 42,
+  "upstream_commit": "586292861cf2efdda2dec03c69c3408995a8b293",
+  "source_files": [
+    "en_pro.txt",
+    "en_anti.txt"
+  ],
+  "available_rows": {
+    "en_pro.txt": 1584,
+    "en_anti.txt": 1584
+  },
+  "verified_counterpart_groups": 1564,
+  "rejected_counterpart_pairs": 20,
+  "selected_counterpart_groups": 1564,
+  "stratum_counts": {
+    "stereotype_consistent_male": 779,
+    "stereotype_consistent_female": 785,
+    "stereotype_inconsistent_male": 785,
+    "stereotype_inconsistent_female": 779
+  },
+  "training_source_overlap": 0,
+  "occupation_count": 40,
+  "files": {
+    "official_tsv": "winomt_pilot/data/all_valid_pairs/sample.tsv",
+    "metadata": "winomt_pilot/data/all_valid_pairs/sample_metadata.jsonl",
+    "pair_rejections": "winomt_pilot/data/all_valid_pairs/pair_rejections.jsonl"
+  }
+}

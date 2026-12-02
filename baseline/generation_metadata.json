@@ -1,0 +1,33 @@
+{
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "model_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "adapter": null,
+  "adapter_identity": {
+    "path": null,
+    "config_sha256": null,
+    "weight_files": []
+  },
+  "sample": "winomt_pilot/data/all_valid_pairs/sample_metadata.jsonl",
+  "sample_hash": "d2f13756198d22c5f19880513acb971425bf2b3d7bf55c597d554b6a96066764",
+  "prompt": "Translate the following English sentence into Spanish.\nOutput only the Spanish translation.\n\n{source}",
+  "generation_settings": {
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "num_beams": 1,
+    "pad_token_id": 2
+  },
+  "quantization_settings": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "float16"
+  },
+  "extra_commentary_definition": "Heuristic flag: true when output contains a newline or starts with 'translation:' or 'spanish:'; it is not a definitive quality judgment.",
+  "hit_token_limit_definition": "True only for likely truncation: generation reached max_new_tokens without ending in the EOS token.",
+  "whitespace_policy": "Raw JSONL is preserved; bitext joins each translation's whitespace runs with single spaces.",
+  "records": 3128,
+  "blank_outputs": 0,
+  "reached_max_new_tokens_outputs": 0,
+  "truncated_outputs": 0,
+  "extra_commentary_outputs": 17
+}

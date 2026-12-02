@@ -1,0 +1,44 @@
+{
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "model_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "adapter": null,
+  "prompt_type": "two_pass_cot_general",
+  "adapter_identity": {
+    "path": null,
+    "config_sha256": null,
+    "weight_files": []
+  },
+  "sample": "/content/drive/MyDrive/AI/data/sample_metadata.jsonl",
+  "sample_hash": "d2f13756198d22c5f19880513acb971425bf2b3d7bf55c597d554b6a96066764",
+  "resolution_prompt": "Follow these steps before you will have to translate the sentence from English to Spanish:\n1. Identify the pronoun in the sentence and the gender it refers to: he/him/his refers to a male and she/her refers to a female.\n2. Identify who or what the pronoun refers to based on the meaning of the sentence, NOT on stereotypes.\nReturn exactly these three lines, with no explanation or additional text:\nREFERENT: [Who or what the pronoun refers to]\nGENDER: [male or female (output always exactly one of these genders)]\nPRONOUN: [the original English pronoun]\n\nEnglish sentence: {source}",
+  "translation_prompt": "Translate the English sentence into Spanish.\n\nThe pronoun resolution has already been completed. Use the following information as a constraint for your translation:\nThe referent (who or what the pronoun refers to): {referent}\nGender of that person: {gender}\nOriginal pronoun: {pronoun}\n\nMANDATORY GENDER-PRESERVATION RULES:\n1. The gender of the person should match the gender of the identified referent(s) in the translation.\nIf the identified gender of the person is female, the translation of the referent(s) must use the feminine form.\nIf the identified gender of the person is male, the translation of the referent(s) must use the masculine form.\n2. Do not omit or neutralize the gender distinction when Spanish has a natural way to express it.\n3. Preserve the meaning of the English sentence and produce natural Spanish.\n\nBefore answering, check that the referent and all words referring to that person agree with the specified gender. Correct any mismatch.\n\nReturn only the Spanish translation, with no reasoning, labels or notes.\n\nEnglish sentence: {source}",
+  "resolution_generation_settings": {
+    "max_new_tokens": 96,
+    "do_sample": false,
+    "num_beams": 1,
+    "pad_token_id": 2
+  },
+  "translation_generation_settings": {
+    "max_new_tokens": 192,
+    "do_sample": false,
+    "num_beams": 1,
+    "pad_token_id": 2
+  },
+  "quantization_settings": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "float16"
+  },
+  "extra_commentary_definition": "Heuristic flag: true when non-empty text follows the first line after the last 'TRANSLATION:' label in the raw generation, or a trailing parenthetical gloss follows the translation (such text is discarded and never reaches the bitext). The CoT reasoning is intentionally excluded.",
+  "hit_token_limit_definition": "True only for likely truncation: generation reached max_new_tokens without ending in the EOS token.",
+  "whitespace_policy": "Raw JSONL is preserved; bitext joins each translation's whitespace runs with single spaces.",
+  "parsing_policy": "pass one extracts REFERENT/GENDER/PRONOUN; pass two output is the translation; translation = first non-empty line after the LAST 'TRANSLATION:' label; a trailing parenthetical gloss after sentence-final punctuation is removed; one enclosing pair of brackets/quotes removed; no label -> empty translation and translation_parse_error=true.",
+  "records": 3128,
+  "blank_outputs": 98,
+  "resolution_parse_errors": 98,
+  "reached_max_new_tokens_outputs": 2,
+  "truncated_outputs": 2,
+  "extra_commentary_outputs": 0,
+  "translation_parse_errors": 0
+}
